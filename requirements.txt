@@ -1,0 +1,11 @@
+streamlit>=1.40
+numpy
+scipy
+soundfile
+opencv-python
+pillow
+matplotlib
+scikit-learn
+# Reconocimiento de alta precisión (opcionales, pesados):
+# deepface
+# resemblyzer
